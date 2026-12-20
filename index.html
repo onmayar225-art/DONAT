@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DONA</title>
+
+    <!-- استدعاء الخطوط المستخدمة في الموقع -->
+    <link href="https://fonts.googleapis.com/css2?family=Modak&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- ربط ملف CSS الخارجي المسؤول عن تنسيق الموقع -->
+    <link rel="stylesheet" href="donastyle.css">
+</head>
+
+<body>
+
+    <!-- نافذة تسجيل الدخول المنبثقة -->
+    <div id="login-popup" class="login-overlay">
+        <a href="#" class="popup-overlay"></a>
+        <div class="login-box">
+            <a href="#" class="close-popup">&times;</a>
+            <h2>Welcome Back!</h2>
+            <p>A Little Bite of Happiness</p>
+
+            <!-- نموذج إدخال بيانات تسجيل الدخول -->
+            <form id="login-form">
+                <input type="text" id="login-username" placeholder="Username or Email" required>
+                <input type="password" id="login-password" placeholder="Password" required>
+                <a href="forgot-password.html" class="forgot">Forgot Password?</a>
+                <button type="submit">LOGIN</button>
+                <p id="login-message"></p>
+            </form>
+
+            <!-- رابط إنشاء حساب جديد -->
+            <div class="register">
+                Don't have an account?
+                <a href="register.html">Create Account</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- القسم الرئيسي للصفحة الرئيسية -->
+    <section class="home-section" id="home">
+
+        <!-- فيديو الخلفية -->
+        <video class="video" autoplay muted playsinline>
+            <source src="video/na.mp4" type="video/mp4">
+        </video>
+
+        <!-- شعار DONA والعبارة التعريفية وأزرار الانتقال -->
+        <div class="logo">
+            <h1><span>D</span><span>O</span><span>N</span><span>A</span></h1>
+            <p>A LITTLE BITE OF HAPPINESS</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="explore-btn">EXPLORE MENU</a>
+                <a href="#login-popup" class="login-btn">LOGIN</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- شريط التنقل بين أقسام الموقع -->
+    <nav class="navbar">
+        <a href="#home" class="nav-logo">DONA</a>
+
+        <!-- روابط الأقسام الرئيسية -->
+        <div class="nav-links">
+            <a href="#home">HOME</a>
+            <a href="#menu">MENU</a>
+            <a href="#boxes">BOXES</a>
+            <a href="#about">ABOUT</a>
+            <a href="#contact">CONTACT</a>
+        </div>
+
+        <!-- أزرار تسجيل الدخول وسلة التسوق -->
+        <div class="nav-actions">
+            <a href="#login-popup" class="login-nav" id="nav-login">LOGIN</a>
+
+            <!-- أيقونة سلة التسوق باستخدام SVG -->
+            <span class="cart-nav" title="Shopping Cart" aria-label="Shopping Cart">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="21" r="1"/>
+                    <circle cx="19" cy="21" r="1"/>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg>
+            </span>
+        </div>
+    </nav>
+
+    <!-- قسم قائمة الدونات -->
+    <section class="menu-section" id="menu">
+
+        <!-- دونات صغيرة للزينة في خلفية القسم -->
+        <div class="floating-donuts">
+            <span class="mini-donut one"></span>
+            <span class="mini-donut two"></span>
+            <span class="mini-donut three"></span>
+            <span class="mini-donut four"></span>
+            <span class="mini-donut five"></span>
+            <span class="mini-donut six"></span>
+            <span class="mini-donut seven"></span>
+            <span class="mini-donut eight"></span>
+            <span class="mini-donut nine"></span>
+            <span class="mini-donut ten"></span>
+            <span class="mini-donut eleven"></span>
+            <span class="mini-donut twelve"></span>
+        </div>
+
+        <!-- عنوان قائمة الدونات -->
+        <div class="menu-heading">
+            <h2>OUR SWEET MENU</h2>
+            <span>Find your little moment of happiness.</span>
+        </div>
+
+        <!-- منطقة تصنيفات الدونات -->
+        <div class="menu-filters" id="menu-categories">
+
+            <!-- الجزء التعريفي باختيار نوع الدونات -->
+            <div class="menu-feature mood-feature">
+                <div class="mood-content">
+                    <span class="mood-label">A LITTLE MOMENT FOR YOU</span>
+                    <h3>WHAT'S YOUR<br><em>SWEET MOOD?</em></h3>
+                    <p>Choose your mood, find your favorite treat.</p>
+                </div>
+
+                <!-- روابط الانتقال إلى تصنيفات الدونات -->
+                <div class="mood-options">
+
+                    <!-- تصنيف الدونات الكلاسيكية -->
+                    <a href="#classic-menu" class="mood-card mood-classic">
+                        <span class="mood-image">
+                            <img src="image/o.png" alt="Classic donut">
+                        </span>
+                        <h4>CLASSIC</h4>
+                        <small>Simply sweet</small>
+                    </a>
+
+                    <!-- تصنيف دونات الشوكولاتة -->
+                    <a href="#chocolate-menu" class="mood-card mood-choco">
+                        <span class="mood-image">
+                            <img src="image/chocola.png" alt="Chocolate donut">
+                        </span>
+                        <h4>CHOCOLATE</h4>
+                        <small>Rich & dreamy</small>
+                    </a>
+
+                    <!-- تصنيف الدونات بالفواكه -->
+                    <a href="#fruity-menu" class="mood-card mood-fruity">
+                        <span class="mood-image">
+                            <img src="image/fruty.png" alt="Fruity donut">
+                        </span>
+                        <h4>FRUITY</h4>
+                        <small>Fresh & lovely</small>
+                    </a>
+                </div>
+            </div>
+
+            <!-- قسم الدونات الكلاسيكية -->
+            <div class="menu-category" id="classic-menu">
+                <div class="category-heading">
+                    <span>THE ORIGINAL FAVORITES</span>
+                    <h3>Classic Donuts</h3>
+                    <p>Simple, soft and always delicious.</p>
+                </div>
+
+                <!-- عرض منتجات الدونات الكلاسيكية -->
+                <div class="menu-grid">
+                    <article class="donut-card classic">
+                        <img src="image/cla2.jpeg" alt="Classic donut">
+                        <div class="donut-info">
+                            <h3>Vanilla Dream</h3>
+                            <p>$3.50</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="donut-card classic">
+                        <img src="image/3.jpg" alt="Classic donut">
+                        <div class="donut-info">
+                            <h3>caramel Sugar</h3>
+                            <p>$3.50</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="donut-card classic">
+                        <img src="image/cla3.jpeg" alt="Classic donut">
+                        <div class="donut-info">
+                            <h3>Honey Glaze</h3>
+                            <p>$3.75</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="donut-card classic">
+                        <img src="image/cla1.jpeg" alt="Classic donut">
+                        <div class="donut-info">
+                            <h3>Sugar Cloud</h3>
+                            <p>$3.50</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- زر الرجوع إلى قائمة التصنيفات -->
+                <a class="back-to-menu" href="#menu">↑ BACK TO MENU</a>
+            </div>
+
+            <!-- قسم دونات الشوكولاتة -->
+            <div class="menu-category chocolate-category" id="chocolate-menu">
+                <div class="category-heading">
+                    <span>FOR THE CHOCO LOVERS</span>
+                    <h3>Chocolate Heaven</h3>
+                    <p>Rich, dreamy and full of chocolate.</p>
+                </div>
+
+                <!-- عرض منتجات دونات الشوكولاتة -->
+                <div class="menu-grid">
+                    <article class="donut-card chocolate">
+                        <img src="image/2.jpg" alt="Chocolate donut">
+                        <div class="donut-info">
+                            <h3>Double Chocolate</h3>
+                            <p>$4.25</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="donut-card lotus">
+                        <img src="image/4.jpeg" alt="Lotus chocolate donut">
+                        <div class="donut-info">
+                            <h3>Lotus Chocolate</h3>
+                            <p>$4.00</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="donut-card kinder">
+                        <img src="image/5.jpeg" alt="Kinder chocolate donut">
+                        <div class="donut-info">
+                            <h3>Kinder Chocolate</h3>
+                            <p>$4.25</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="donut-card chocolate">
+                        <img src="image/44.jpg" alt="Mixed berries and chocolate donut">
+                        <div class="donut-info">
+                            <h3>Mixed Berries & Chocolate</h3>
+                            <p>$4.50</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- زر الرجوع إلى قائمة التصنيفات -->
+                <a class="back-to-menu" href="#menu">↑ BACK TO MENU</a>
+            </div>
+
+            <!-- قسم الدونات بالفواكه -->
+            <div class="menu-category fruity-category" id="fruity-menu">
+                <div class="category-heading">
+                    <span>FRESH & FRUITY</span>
+                    <h3>Fruity Feelings</h3>
+                    <p>A little fruity twist in every bite.</p>
+                </div>
+
+                <!-- عرض منتجات الدونات بالفواكه -->
+                <div class="menu-grid">
+                    <article class="donut-card strawberry">
+                        <img src="image/8.jpeg" alt="Strawberry donut">
+                        <div class="donut-info">
+                            <h3>Strawberry Kiss</h3>
+                            <p>$4.00</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="donut-card blueberry">
+                        <img src="image/6.jpeg" alt="Blueberry donut">
+                        <div class="donut-info">
+                            <h3>Blueberry Bliss</h3>
+                            <p>$4.00</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="donut-card peach">
+                        <img src="image/555.jpg" alt="Peach donut">
+                        <div class="donut-info">
+                            <h3>Peachy Love</h3>
+                            <p>$4.25</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="donut-card lemon">
+                        <img src="image/9.jpg" alt="Lemon donut">
+                        <div class="donut-info">
+                            <h3>Lemon Zest</h3>
+                            <p>$4.00</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- زر الرجوع إلى قائمة التصنيفات -->
+                <a class="back-to-menu" href="#menu">↑ BACK TO MENU</a>
+            </div>
+
+            <!-- العبارة الختامية لقسم القائمة -->
+            <p class="menu-footer-note">MADE FRESH • MADE TO MAKE YOU SMILE</p>
+        </div>
+    </section>
+
+    <!-- قسم عرض صناديق الدونات -->
+    <section class="boxes-section" id="boxes">
+        <div class="boxes-heading">
+            <span>MADE WITH LOVE</span>
+            <h2>Pick Your Happiness</h2>
+            <p>Every box has a little story and a lot of sweetness.</p>
+        </div>
+
+        <div class="box-showcase">
+
+            <!-- أزرار الاختيار المستخدمة للتحكم في عرض الصناديق بواسطة CSS -->
+            <input type="radio" name="box-slide" id="box1" checked>
+            <input type="radio" name="box-slide" id="box2">
+            <input type="radio" name="box-slide" id="box3">
+            <input type="radio" name="box-slide" id="box4">
+            <input type="radio" name="box-slide" id="box5">
+
+            <!-- محتويات الصناديق الخمسة -->
+            <div class="box-stage">
+
+                <!-- الصندوق الأول -->
+                <article class="showcase-item">
+                    <div class="showcase-image">
+                        <img src="image/salla.png" alt="Party Box">
+                    </div>
+                    <h3 class="box-name">Friends Basket</h3>
+                    <div class="showcase-details">
+                        <span>$20</span>
+                        <button type="button">ADD TO CART</button>
+                    </div>
+                </article>
+
+                <!-- الصندوق الثاني -->
+                <article class="showcase-item">
+                    <div class="showcase-image">
+                        <img src="image/image.png" alt="Love Box">
+                    </div>
+                    <h3 class="box-name">Single Box</h3>
+                    <div class="showcase-details">
+                        <span>$15</span>
+                        <button type="button">ADD TO CART</button>
+                    </div>
+                </article>
+
+                <!-- الصندوق الثالث -->
+                <article class="showcase-item">
+                    <div class="showcase-image">
+                        <img src="image/haram.png" alt="Chocolate Box">
+                    </div>
+                    <h3 class="box-name">Donut Tower</h3>
+                    <div class="showcase-details">
+                        <span>$18</span>
+                        <button type="button">ADD TO CART</button>
+                    </div>
+                </article>
+
+                <!-- الصندوق الرابع -->
+                <article class="showcase-item">
+                    <div class="showcase-image">
+                        <img src="image/box2.png" alt="Fruity Box">
+                    </div>
+                    <h3 class="box-name">Mix Box</h3>
+                    <div class="showcase-details">
+                        <span>$17</span>
+                        <button type="button">ADD TO CART</button>
+                    </div>
+                </article>
+
+                <!-- الصندوق الخامس -->
+                <article class="showcase-item">
+                    <div class="showcase-image">
+                        <img src="image/globox.png" alt="DONA Signature Box">
+                    </div>
+                    <h3 class="box-name">Sweet Gift Box</h3>
+                    <div class="showcase-details">
+                        <span>$22</span>
+                        <button type="button">ADD TO CART</button>
+                    </div>
+                </article>
+            </div>
+
+            <!-- أسهم الرجوع إلى الصندوق السابق -->
+            <div class="prev-controls">
+                <label for="box5" class="box-arrow prev-1">&#10094;</label>
+                <label for="box1" class="box-arrow prev-2">&#10094;</label>
+                <label for="box2" class="box-arrow prev-3">&#10094;</label>
+                <label for="box3" class="box-arrow prev-4">&#10094;</label>
+                <label for="box4" class="box-arrow prev-5">&#10094;</label>
+            </div>
+
+            <!-- أسهم الانتقال إلى الصندوق التالي -->
+            <div class="next-controls">
+                <label for="box2" class="box-arrow next-1">&#10095;</label>
+                <label for="box3" class="box-arrow next-2">&#10095;</label>
+                <label for="box4" class="box-arrow next-3">&#10095;</label>
+                <label for="box5" class="box-arrow next-4">&#10095;</label>
+                <label for="box1" class="box-arrow next-5">&#10095;</label>
+            </div>
+
+            <!-- مكان عرض عداد الصناديق -->
+            <div class="box-counter"></div>
+        </div>
+
+        <!-- العبارة الختامية لقسم الصناديق -->
+        <p class="boxes-footer">A LITTLE BOX. A LOT OF HAPPINESS. ♡</p>
+    </section>
+
+    <!-- قسم التعريف بعلامة DONA -->
+    <section class="about-section" id="about">
+
+        <!-- عناصر الدونات الزخرفية في خلفية القسم -->
+        <div class="about-donuts">
+            <span class="about-donut d1"></span>
+            <span class="about-donut d2"></span>
+            <span class="about-donut d3"></span>
+            <span class="about-donut d4"></span>
+            <span class="about-donut d5"></span>
+            <span class="about-donut d6"></span>
+            <span class="about-donut d7"></span>
+            <span class="about-donut d8"></span>
+            <span class="about-donut d9"></span>
+            <span class="about-donut d10"></span>
+            <span class="about-donut d11"></span>
+            <span class="about-donut d12"></span>
+        </div>
+
+        <!-- فيديو الخلفية الخاص بقسم التعريف -->
+        <div class="about-video">
+            <video autoplay muted loop playsinline>
+                <source src="video/tk.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- المحتوى التعريفي بالموقع -->
+        <div class="about-content">
+            <h2>THE STORY OF DONA</h2>
+
+            <p class="about-intro">
+                A little sweetness can turn an ordinary moment into something special.
+            </p>
+
+            <p class="about-description">
+                At DONA, we bring together delightful flavors, soft freshly-made donuts and thoughtful details to create treats worth sharing. From your everyday little craving to your sweetest celebrations, every DONA moment is made to bring a smile.
+            </p>
+
+            <!-- القيم والمميزات الخاصة بعلامة DONA -->
+            <div class="about-values">
+
+                <!-- القيمة الأولى -->
+                <div class="about-value">
+                    <strong>FRESHLY MADE</strong>
+                    <span>Prepared with care</span>
+                </div>
+
+                <!-- القيمة الثانية -->
+                <div class="about-value">
+                    <strong>LOVELY FLAVORS</strong>
+                    <span>A taste for every mood</span>
+                </div>
+
+                <!-- القيمة الثالثة -->
+                <div class="about-value">
+                    <strong>MADE TO SHARE</strong>
+                    <span>Sweet moments together</span>
+                </div>
+            </div>
+
+            <!-- العبارة المميزة وزر استكشاف القائمة -->
+            <span class="about-tagline">A Little Bite of Happiness.</span>
+            <a href="#menu" class="about-cta">DISCOVER OUR MENU</a>
+        </div>
+    </section>
+
+    <!-- قسم التواصل مع الموقع -->
+    <section class="contact-section" id="contact">
+        <span class="section-kicker">WE WOULD LOVE TO HEAR FROM YOU</span>
+        <h2>LET'S CONNECT</h2>
+
+        <!-- نص تعريفي يشجع الزوار على التواصل -->
+        <p class="contact-intro">
+            Have a question, a special request or a sweet idea? Get in touch with the DONA team. We are always happy to hear from you.
+        </p>
+
+        <!-- بطاقات وسائل التواصل -->
+        <div class="contact-cards">
+
+            <!-- بطاقة Instagram -->
+            <a href="#" class="contact-card" aria-label="DONA Instagram">
+                <span class="contact-icon">◎</span>
+                <strong>FOLLOW OUR JOURNEY</strong>
+                <span>Find us on Instagram</span>
+            </a>
+
+            <!-- بطاقة Facebook -->
+            <a href="#" class="contact-card" aria-label="DONA Facebook">
+                <span class="contact-icon">f</span>
+                <strong>STAY CONNECTED</strong>
+                <span>Follow DONA on Facebook</span>
+            </a>
+
+            <!-- بطاقة البريد الإلكتروني -->
+            <a href="mailto:info@dona.com" class="contact-card">
+                <span class="contact-icon">✉</span>
+                <strong>SEND US AN EMAIL</strong>
+                <span>info@dona.com</span>
+            </a>
+        </div>
+
+        <!-- العبارة الختامية لقسم التواصل -->
+        <span class="contact-note">DONA • MADE FRESH, MADE WITH LOVE</span>
+    </section>
+
+    <!-- كود JavaScript الخاص بعملية تسجيل الدخول -->
+    <script>
+
+        // استرجاع قائمة المستخدمين المسجلين من التخزين المحلي
+        let users = JSON.parse(localStorage.getItem("donaUsers")) || [];
+
+        // تنفيذ عملية تسجيل الدخول عند إرسال النموذج
+        document.getElementById("login-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            // الحصول على اسم المستخدم وكلمة المرور والرسالة
+            let username = document.getElementById("login-username").value.trim();
+            let password = document.getElementById("login-password").value;
+            let message = document.getElementById("login-message");
+
+            // البحث عن المستخدم ومطابقة بيانات تسجيل الدخول
+            let user = users.find(function (item) {
+                return (
+                    item.username.toLowerCase() === username.toLowerCase() ||
+                    item.email.toLowerCase() === username.toLowerCase()
+                ) && item.password === password;
+            });
+
+            // التحقق من صحة بيانات تسجيل الدخول
+            if (user) {
+
+                // حفظ بيانات المستخدم الحالي في التخزين المحلي
+                localStorage.setItem("donaCurrentUser", JSON.stringify({
+                    username: user.username,
+                    email: user.email
+                }));
+
+                message.style.color = "green";
+                message.textContent = "Login successful!";
+
+                // إغلاق نافذة تسجيل الدخول وتحديث شريط التنقل
+                setTimeout(function () {
+                    window.location.hash = "";
+                    updateLogin();
+                }, 700);
+            } else {
+
+                // عرض رسالة خطأ إذا كانت بيانات الدخول غير صحيحة
+                message.style.color = "#D94F86";
+                message.textContent = "Incorrect username or password.";
+            }
+        });
+
+        // دالة تحديث زر تسجيل الدخول في شريط التنقل
+        function updateLogin() {
+            let currentUser = JSON.parse(localStorage.getItem("donaCurrentUser"));
+            let navLogin = document.getElementById("nav-login");
+
+            // التحقق من وجود مستخدم مسجل الدخول
+            if (currentUser) {
+                navLogin.textContent = currentUser.username;
+                navLogin.href = "#";
+
+                // تنفيذ تسجيل الخروج عند الضغط على اسم المستخدم
+                navLogin.onclick = function (e) {
+                    e.preventDefault();
+                    localStorage.removeItem("donaCurrentUser");
+                    updateLogin();
+                };
+
+                navLogin.title = "Click to logout";
+            } else {
+
+                // إظهار زر تسجيل الدخول إذا لم يكن هناك مستخدم مسجل
+                navLogin.textContent = "LOGIN";
+                navLogin.href = "#login-popup";
+                navLogin.onclick = null;
+                navLogin.title = "Login";
+            }
+        }
+
+        // استدعاء الدالة عند تحميل الصفحة لتحديث حالة تسجيل الدخول
+        updateLogin();
+
+    </script>
+
+</body>
+</html>
